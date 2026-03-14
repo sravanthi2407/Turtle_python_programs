@@ -1,0 +1,28 @@
+from turtle import Turtle,Screen
+screen = Screen()
+tom = Turtle()
+def up():
+    tom.setheading(90)
+    tom.fd(20)
+def down():
+    tom.setheading(270)
+    tom.fd(20)
+def left():
+    tom.setheading(180)
+    tom.fd(20)
+def right():
+    tom.setheading(0)
+    tom.fd(20)
+def clear_screen():
+    tom.clear()
+    tom.penup()
+    tom.home()
+    tom.pendown()
+screen.listen()
+screen.onkey(fun=up,key="Up")
+screen.onkey(fun=down,key="Down")
+screen.onkey(fun=left,key="Left")
+screen.onkey(fun=right,key="Right")
+screen.onkey(fun=clear_screen,key="C")
+screen.exitonclick()
+
